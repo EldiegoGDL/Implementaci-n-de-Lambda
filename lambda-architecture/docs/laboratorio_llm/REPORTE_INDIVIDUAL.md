@@ -7,12 +7,12 @@
 | Dato | Información |
 |---|---|
 | Nombre de quien entrega | Diego Ignacio Garcia Diaz de Leon |
-| Grupo y equipo, si aplica | Equipo Zero Downtime; grupo: PENDIENTE |
+| Grupo y equipo, si aplica | Equipo Zero Downtime;  |
 | Repositorio o copia evaluada | https://github.com/EldiegoGDL/Implementaci-n-de-Lambda (copia local; raíz Git `implementacion lambda`, proyecto en el subdirectorio `lambda-architecture`) |
 | Rama | `agente` |
 | Commit inicial | `08bb8100315bd99315f0f66ce3b24c83d67a2de5` ("incorporacion del agente reintento 2"); fecha: 2026-11-21 13:11:02 -0600 |
 | Commit final | `d7d8690` ("Validate preflight environment"); SHA completo `d7d8690b7ea181b6b915340c552df8ac96d9323c`; fecha: 2026-12-03 14:52:56 -0600 |
-| Fecha de elaboración | 2026-12-03 (borrador; confirmar fecha de entrega) |
+| Fecha de elaboración | 2026-12-03 |
 | Agente/modelo y forma de acceso | Copilot SDK dentro de VS Code, con terminal PowerShell local; versión del modelo: PENDIENTE (no se capturó) |
 | Sistema operativo usado | Microsoft Windows 10 Pro, versión 10.0.19045, 64 bits |
 
@@ -223,11 +223,12 @@ Responde con ejemplos de tu trabajo. Hechos que pueden ayudarte a recordar, no r
 
 ### Lista de archivos enlazados
 
-- [Código del preflight](lambda-architecture/preflight.py)
-- [Propuesta y vistas iniciales](lambda-architecture/docs/laboratorio_llm/AVANCE_SABADO.md)
-- [Contexto](lambda-architecture/docs/laboratorio_llm/CONTEXTO.md)
-- [Pruebas y evidencias](docs/laboratorio_llm/PRUEBAS.md): PENDIENTE de crear; las salidas están en los apéndices de este reporte
-- Commits: `e2a5244` (Docker), `4d2daba` (puertos), `d7d8690` (`.env`, commit final)
+- [Código del preflight](../../preflight.py)
+- [Propuesta y vistas iniciales](AVANCE_SABADO.md)
+- [Contexto](CONTEXTO.md) (sin seguimiento al momento de redactar; el enlace funciona una vez que el archivo esté commiteado)
+- Pruebas y evidencias: `PRUEBAS.md` no existe; las salidas observadas están en el apéndice de este reporte
+- Commit final de la mejora: [`d7d8690`](https://github.com/EldiegoGDL/Implementaci-n-de-Lambda/commit/d7d8690b7ea181b6b915340c552df8ac96d9323c)
+- Commits anteriores: [`e2a5244`](https://github.com/EldiegoGDL/Implementaci-n-de-Lambda/commit/e2a5244e3ccd13c816134954af887e9b83934d6e) y [`4d2daba`](https://github.com/EldiegoGDL/Implementaci-n-de-Lambda/commit/4d2dabab470a077b1fbccc1721b15af19089ee39)
 
 ## 9. Lista de revisión antes de entregar
 
