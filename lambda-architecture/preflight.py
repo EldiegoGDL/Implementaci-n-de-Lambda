@@ -1,8 +1,11 @@
+import socket
 import subprocess
 import sys
 
 
 DOCKER_TIMEOUT_SECONDS = 10
+PORT_TIMEOUT_SECONDS = 1
+PORTS = (9092, 5432, 5001, 8000, 3000)
 
 
 def _print_output(label, output):
@@ -50,8 +53,30 @@ def check_docker_daemon():
     return 0
 
 
+def check_ports():
+    all_open = True
+
+    for port in PORTS:
+        try:
+            with socket.create_connection(
+                ("localhost", port),
+                timeout=PORT_TIMEOUT_SECONDS,
+            ):
+                print(
+                    f"localhost:{port}: abierto "
+                    "(conexion TCP; no confirma que el servicio funcione)"
+                )
+        except OSError:
+            print(f"localhost:{port}: sin respuesta")
+            all_open = False
+
+    return all_open
+
+
 def main():
-    return check_docker_daemon()
+    docker_status = check_docker_daemon()
+    ports_open = check_ports()
+    return 0 if docker_status == 0 and ports_open else 1
 
 
 if __name__ == "__main__":
